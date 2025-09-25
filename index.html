@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div>
+        <h2>Get User Info</h2>
+        <input
+          type="number"
+          id="userIdInput"
+          placeholder="Enter User ID"
+          min="1"
+        />
+        <button onclick="getUserInfo()" class="searchBtn">Get User Info</button>
+        <div class="error" id="error"></div>
+        <div class="user-info" id="userInfo"></div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
